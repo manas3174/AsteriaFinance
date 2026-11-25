@@ -1,0 +1,2 @@
+model,sub_team,features_used,gender_excluded,best_hyperparameters,cv_pr_auc_train,threshold,train_roc_auc,valid_roc_auc,valid_pr_auc,valid_accuracy,valid_precision,valid_recall,valid_f1,flagged,TP,FP,FN,TN
+Random forest (tuned),B - Trees and forests,187,True,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 30}",0.229,0.482,0.948,0.766,0.25,0.838,0.237,0.454,0.311,836,198,638,238,4326
