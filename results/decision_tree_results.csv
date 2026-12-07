@@ -1,2 +1,0 @@
-model,sub_team,features_used,gender_excluded,best_hyperparameters,cv_pr_auc_train,threshold,train_roc_auc,valid_roc_auc,valid_pr_auc,valid_accuracy,valid_precision,valid_recall,valid_f1,flagged,TP,FP,FN,TN
-Decision tree (tuned),B - Trees and forests,187,True,"{'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 100}",0.173,0.587,0.772,0.688,0.184,0.764,0.169,0.489,0.251,1262,213,1049,223,3915
