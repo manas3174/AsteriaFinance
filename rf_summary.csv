@@ -1,0 +1,2 @@
+Config,Mean Train AUC,OOF ROC-AUC,Train-Val Gap,Val Std,OOF PR-AUC,Recall (@0.5),F1 (@0.5),Best F1 (grid),Best Threshold,TN,FP,FN,TP,Params
+Deep_Leaf20,0.9590710570234127,0.7567203683031589,0.20235068872025375,0.006204376924278521,0.23829718795737695,0.0,0.0,0.30466251472816025,0.15,21964,2856,1275,905,"{'n_estimators': 300, 'max_depth': 20, 'min_samples_leaf': 20, 'max_features': 'sqrt', 'criterion': 'entropy'}"
